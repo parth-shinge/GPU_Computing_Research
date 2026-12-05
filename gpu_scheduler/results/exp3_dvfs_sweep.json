@@ -1,0 +1,56 @@
+{
+  "Transformer": {
+    "max": {
+      "flops_per_watt": 0.6897,
+      "exec_time_s": 0.0019
+    },
+    "high": {
+      "flops_per_watt": 0.7763,
+      "exec_time_s": 0.0021
+    },
+    "mid": {
+      "flops_per_watt": 0.8651,
+      "exec_time_s": 0.0025
+    },
+    "low": {
+      "flops_per_watt": 0.949,
+      "exec_time_s": 0.0031
+    }
+  },
+  "GNN": {
+    "max": {
+      "flops_per_watt": 0.6856,
+      "exec_time_s": 0.735
+    },
+    "high": {
+      "flops_per_watt": 0.7337,
+      "exec_time_s": 0.8167
+    },
+    "mid": {
+      "flops_per_watt": 0.8458,
+      "exec_time_s": 0.9423
+    },
+    "low": {
+      "flops_per_watt": 0.9059,
+      "exec_time_s": 1.1855
+    }
+  },
+  "Stencil": {
+    "max": {
+      "flops_per_watt": 0.6565,
+      "exec_time_s": 2.204
+    },
+    "high": {
+      "flops_per_watt": 0.7162,
+      "exec_time_s": 2.4489
+    },
+    "mid": {
+      "flops_per_watt": 0.8091,
+      "exec_time_s": 2.8256
+    },
+    "low": {
+      "flops_per_watt": 0.8529,
+      "exec_time_s": 3.5548
+    }
+  }
+}

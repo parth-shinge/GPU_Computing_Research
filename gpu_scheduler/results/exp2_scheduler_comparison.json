@@ -1,0 +1,20 @@
+{
+  "slo_pct": {
+    "eas_mean": 100.0,
+    "eas_std": 0.0,
+    "rr_mean": 100.0,
+    "rr_std": 0.0
+  },
+  "avg_latency_s": {
+    "eas_mean": 1.131,
+    "eas_std": 0.0,
+    "rr_mean": 2.436,
+    "rr_std": 0.0
+  },
+  "total_energy_kj": {
+    "eas_mean": 7.0918,
+    "eas_std": 0.05925116032619123,
+    "rr_mean": 13.103,
+    "rr_std": 0.2352424281459451
+  }
+}

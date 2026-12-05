@@ -1,0 +1,27 @@
+% TABLE I — Performance Results
+% Paste into your IEEE paper .tex file
+\begin{table}[!t]
+\renewcommand{\arraystretch}{1.2}
+\caption{Performance Results: Baseline vs Optimised Across All Workloads}
+\label{tab:results}
+\centering
+\scriptsize
+\begin{tabular}{llllllllllll}
+\hline\hline
+\textbf{Workload} & \textbf{Configuration} & \textbf{Base Lat. (ms)} & \textbf{Opt Lat. (ms)} & \textbf{Speedup} & \textbf{Base TFLOP/s} & \textbf{Opt TFLOP/s} & \textbf{Base HW Util%} & \textbf{Opt HW Util%} & \textbf{Util Gain (pp)} & \textbf{Base BW (GB/s)} & \textbf{Opt BW (GB/s)} \\
+\hline
+Attention & Small  (B=1,  S=512) & 0.250 & 0.128 & 1.95× & 2.191 & 4.276 & 5.7 & 11.2 & +5.5 & 83.9 & 16.4 \\
+Attention & Medium (B=2,  S=1024) & 2.299 & 0.282 & 8.16× & 1.905 & 15.550 & 5.0 & 40.7 & +35.7 & 65.7 & 29.8 \\
+Attention & Large  (B=4,  S=2048) & 33.844 & 3.909 & 8.66× & 2.070 & 17.925 & 5.4 & 46.9 & +41.5 & 67.4 & 17.2 \\
+Attention & XL     (B=1,  S=4096) & 75.805 & 16.363 & 4.63× & 3.662 & 16.963 & 9.6 & 44.4 & +34.8 & 60.2 & 8.2 \\
+GNN SpMM & Small   (V=2K,   d=10) & 0.144 & 0.145 & 0.99× & 0.135 & 0.133 & 0.3 & 0.3 & +0.0 & 9.1 & 61.3 \\
+GNN SpMM & Medium  (V=8K,   d=15) & 0.166 & 2.481 & 0.07× & 1.808 & 0.121 & 4.7 & 0.3 & +-4.4 & 59.9 & 55.8 \\
+GNN SpMM & Large   (V=16K,  d=20) & 0.711 & 12.793 & 0.06× & 3.257 & 0.181 & 8.5 & 0.5 & +-8.1 & 53.1 & 43.3 \\
+GNN SpMM & XLarge  (V=32K,  d=25) & 1.636 & 48.510 & 0.03× & 2.881 & 0.097 & 7.5 & 0.2 & +-7.3 & 47.2 & 45.0 \\
+Stencil 3D & Small   (64³) & 0.234 & 0.383 & 0.61× & 0.015 & 0.009 & 0.0 & 0.0 & +-0.0 & 35.9 & 3.8 \\
+Stencil 3D & Medium  (128³) & 0.218 & 0.670 & 0.33× & 0.125 & 0.041 & 0.3 & 0.1 & +-0.2 & 307.7 & 17.2 \\
+Stencil 3D & Large   (256³) & 6.367 & 4.020 & 1.58× & 0.034 & 0.054 & 0.1 & 0.1 & +0.1 & 84.3 & 22.9 \\
+Stencil 3D & XLarge  (384³) & 21.496 & 13.028 & 1.65× & 0.034 & 0.057 & 0.1 & 0.1 & +0.1 & 84.3 & 23.9 \\
+\hline\hline
+\end{tabular}
+\end{table}

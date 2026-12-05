@@ -1,0 +1,2 @@
+name,sm_count,clock_ghz,vram_gb,peak_fp16_tflops,peak_mem_bw_gbs,cuda_capability,compute_arch
+NVIDIA GeForce RTX 4060 Laptop GPU,24,3.1,8.6,38.2,256.0,8.9,Ada Lovelace

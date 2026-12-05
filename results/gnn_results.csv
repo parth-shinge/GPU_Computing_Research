@@ -1,0 +1,5 @@
+Workload,Config,Nodes,Avg_Degree,Edges,Density,FeatIn,FLOPs,Base_Latency_ms,Base_TFLOPS,Base_BW_GBs,Base_HWUtil_pct,Base_AI,Base_Bottleneck,Opt_Latency_ms,Opt_TFLOPS,Opt_BW_GBs,Opt_HWUtil_pct,Opt_AI,Opt_Bottleneck,Speedup,Fused_Latency_ms,Fused_Speedup,HWUtil_Gain_pct
+GNN_SpMM,"Small   (V=2K,   d=10)",2048,10,20612,0.004914,64,19415552,0.1444,0.1345,9.09,0.35,14.795,memory,0.1455,0.1334,61.31,0.35,2.176,memory,0.99,0.2509,0.58,0.0
+GNN_SpMM,"Medium  (V=8K,   d=15)",8192,15,123216,0.001836,128,299978752,0.1659,1.8083,59.88,4.73,30.201,memory,2.4812,0.1209,55.8,0.32,2.167,memory,0.07,2.4463,0.07,-4.41
+GNN_SpMM,"Large   (V=16K,  d=20)",16384,20,326564,0.001217,256,2314684416,0.7107,3.2571,53.1,8.53,61.34,memory,12.7928,0.1809,43.29,0.47,4.18,memory,0.06,11.8537,0.06,-8.06
+GNN_SpMM,"XLarge  (V=32K,  d=25)",32768,25,819351,0.000763,256,4714475008,1.6364,2.8811,47.18,7.54,61.066,memory,48.51,0.0972,44.96,0.25,2.161,memory,0.03,48.3021,0.03,-7.29

@@ -1,0 +1,13 @@
+Workload,Configuration,Base AI (F/B),Opt AI (F/B),Base HW Util%,Opt HW Util%,Base BW (GB/s),Opt BW (GB/s),Bottleneck Shift,Speedup
+Attention,"Small  (B=1,  S=512)",26.10,261.00,5.7%,11.2%,83.9,16.4,memory → compute,1.95×
+Attention,"Medium (B=2,  S=1024)",29.00,522.00,5.0%,40.7%,65.7,29.8,memory → compute,8.16×
+Attention,"Large  (B=4,  S=2048)",30.71,1044.00,5.4%,46.9%,67.4,17.2,memory → compute,8.66×
+Attention,"XL     (B=1,  S=4096)",60.82,2068.00,9.6%,44.4%,60.2,8.2,memory → compute,4.63×
+GNN_SpMM,"Small   (V=2K,   d=10)",14.79,2.18,0.3%,0.3%,9.1,61.3,→,0.99×
+GNN_SpMM,"Medium  (V=8K,   d=15)",30.20,2.17,4.7%,0.3%,59.9,55.8,→,0.07×
+GNN_SpMM,"Large   (V=16K,  d=20)",61.34,4.18,8.5%,0.5%,53.1,43.3,→,0.06×
+GNN_SpMM,"XLarge  (V=32K,  d=25)",61.07,2.16,7.5%,0.2%,47.2,45.0,→,0.03×
+Stencil_3D,Small   (64³),0.41,2.36,0.0%,0.0%,35.9,3.8,→,0.61×
+Stencil_3D,Medium  (128³),0.41,2.36,0.3%,0.1%,307.7,17.2,→,0.33×
+Stencil_3D,Large   (256³),0.41,2.36,0.1%,0.1%,84.3,22.9,→,1.58×
+Stencil_3D,XLarge  (384³),0.41,2.36,0.1%,0.1%,84.3,23.9,→,1.65×

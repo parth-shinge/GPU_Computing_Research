@@ -1,0 +1,5 @@
+Workload,Config,GridSize_N,Total_Points,FLOPs,Base_Latency_ms,Base_TFLOPS,Base_BW_GBs,Base_HWUtil_pct,Base_AI,Base_Bottleneck,Tiled_Latency_ms,Tiled_TFLOPS,Tiled_HWUtil_pct,Tiled_Speedup,Opt_Latency_ms,Opt_TFLOPS,Opt_BW_GBs,Opt_HWUtil_pct,Opt_AI,Opt_Bottleneck,Speedup,HWUtil_Gain_pct
+Stencil_3D,Small   (64³),64,262144,3407872,0.2335,0.0146,35.93,0.04,0.406,memory,0.4432,0.0077,0.02,0.53,0.383,0.0089,3.76,0.02,2.364,memory,0.61,-0.02
+Stencil_3D,Medium  (128³),128,2097152,27262976,0.2181,0.125,307.68,0.33,0.406,memory,1.5695,0.0174,0.05,0.14,0.6697,0.0407,17.22,0.11,2.364,memory,0.33,-0.22
+Stencil_3D,Large   (256³),256,16777216,218103808,6.3673,0.0343,84.32,0.09,0.406,memory,11.0797,0.0197,0.05,0.57,4.02,0.0543,22.95,0.14,2.364,memory,1.58,0.05
+Stencil_3D,XLarge  (384³),384,56623104,736100352,21.4958,0.0342,84.29,0.09,0.406,memory,37.3023,0.0197,0.05,0.58,13.0284,0.0565,23.9,0.15,2.364,memory,1.65,0.06

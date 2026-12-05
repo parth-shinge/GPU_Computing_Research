@@ -1,0 +1,80 @@
+[
+  {
+    "workload": "Transformer Attention",
+    "variant": "baseline",
+    "util_pct": 24.65,
+    "power_w": 247.4625,
+    "temp_c": 61.7125,
+    "tflops": 81.34875,
+    "flops_per_watt": 0.32985,
+    "mem_bw_pct": 88.55,
+    "exec_time_s": 0.0067,
+    "energy_j": 1.649125,
+    "notes": "Unfused Q@K and softmax@V \u2014 HBM round-trip bottleneck"
+  },
+  {
+    "workload": "Transformer Attention",
+    "variant": "optimised",
+    "util_pct": 83.75,
+    "power_w": 398.1375,
+    "temp_c": 73.9,
+    "tflops": 276.305,
+    "flops_per_watt": 0.6955875,
+    "mem_bw_pct": 30.662499999999998,
+    "exec_time_s": 0.0019,
+    "energy_j": 0.769375,
+    "notes": "SRAM tiling + warp specialisation + TMA async \u2014 compute-bound"
+  },
+  {
+    "workload": "GNN Sparse SpMM",
+    "variant": "baseline",
+    "util_pct": 16.1125,
+    "power_w": 180.6375,
+    "temp_c": 51.5375,
+    "tflops": 53.17125,
+    "flops_per_watt": 0.3031375,
+    "mem_bw_pct": 77.9,
+    "exec_time_s": 3.5,
+    "energy_j": 632.249375,
+    "notes": "cuSPARSE scatter-gather \u2014 severe warp divergence"
+  },
+  {
+    "workload": "GNN Sparse SpMM",
+    "variant": "optimised",
+    "util_pct": 60.8125,
+    "power_w": 310.3,
+    "temp_c": 62.3375,
+    "tflops": 200.7325,
+    "flops_per_watt": 0.649925,
+    "mem_bw_pct": 50.9,
+    "exec_time_s": 0.735,
+    "energy_j": 228.076375,
+    "notes": "Dense reformulation + tensor cores + GRE reordering"
+  },
+  {
+    "workload": "HPC 3D Stencil",
+    "variant": "baseline",
+    "util_pct": 35.1375,
+    "power_w": 267.2125,
+    "temp_c": 61.975,
+    "tflops": 116.0,
+    "flops_per_watt": 0.4356125,
+    "mem_bw_pct": 82.0375,
+    "exec_time_s": 3.8,
+    "energy_j": 1015.38975,
+    "notes": "Na\u00efve global-memory stencil \u2014 L2 thrashing"
+  },
+  {
+    "workload": "HPC 3D Stencil",
+    "variant": "optimised",
+    "util_pct": 68.4375,
+    "power_w": 343.4125,
+    "temp_c": 69.3,
+    "tflops": 225.8325,
+    "flops_per_watt": 0.659925,
+    "mem_bw_pct": 47.05,
+    "exec_time_s": 2.204,
+    "energy_j": 756.879875,
+    "notes": "3D shared-memory tiling + register reuse + prefetch"
+  }
+]

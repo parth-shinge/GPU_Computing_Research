@@ -1,0 +1,5 @@
+Workload,Config,Batch,Heads,SeqLen,HeadDim,FLOPs,Base_Latency_ms,Base_TFLOPS,Base_BW_GBs,Base_HWUtil_pct,Base_AI,Base_Bottleneck,FP16_Latency_ms,FP16_TFLOPS,FP16_HWUtil_pct,FP16_Speedup,Opt_Latency_ms,Opt_TFLOPS,Opt_BW_GBs,Opt_HWUtil_pct,Opt_AI,Opt_Bottleneck,Speedup,HWUtil_Gain_pct
+Attention,"Small  (B=1,  S=512)",1,8,512,64,547356672,0.2499,2.1907,83.93,5.73,26.1,memory,0.2765,1.9797,5.18,0.9,0.128,4.2762,16.38,11.19,261.0,compute,1.95,5.46
+Attention,"Medium (B=2,  S=1024)",2,8,1024,64,4378853376,2.2989,1.9048,65.68,4.99,29.0,memory,2.4218,1.8081,4.73,0.95,0.2816,15.5499,29.79,40.71,522.0,compute,8.16,35.72
+Attention,"Large  (B=4,  S=2048)",4,16,2048,64,70061654016,33.8441,2.0701,67.42,5.42,30.706,memory,35.6547,1.965,5.14,0.95,3.9086,17.925,17.17,46.92,1044.0,compute,8.66,41.5
+Attention,"XL     (B=1,  S=4096)",1,32,4096,128,277562261504,75.8047,3.6615,60.2,9.59,60.824,memory,348.1447,0.7973,2.09,0.22,16.3625,16.9633,8.2,44.41,2068.0,compute,4.63,34.82
