@@ -3,12 +3,37 @@ __pycache__/
 *.py[cod]
 *$py.class
 *.egg-info/
+*.egg
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
 .venv/
 venv/
 env/
+.conda/
 
-# IDE / OS
+# Jupyter
+.ipynb_checkpoints/
+
+# NVIDIA Nsight profiler reports (large binaries)
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+*.sqlite
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# IDE & OS
 .vscode/
 .idea/
+*.swp
+*.swo
 .DS_Store
 Thumbs.db
+Desktop.ini
